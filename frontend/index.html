@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>GiftShop</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>GiftShop</h1>
+    <button id="viewCartBtn">Cart (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <main>
+    <section id="products"></section>
+
+    <section id="cartModal" class="hidden">
+      <h2>Your Cart</h2>
+      <ul id="cartList"></ul>
+      <div>Total: ₹<span id="cartTotal">0</span></div>
+      <h3>Customer Details</h3>
+      <input id="custName" placeholder="Name"/><br/>
+      <input id="custEmail" placeholder="Email"/><br/>
+      <textarea id="custAddress" placeholder="Address"></textarea><br/>
+      <button id="placeOrder">Place Order</button>
+      <button id="closeCart">Close</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
